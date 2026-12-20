@@ -319,6 +319,12 @@ strong,span{
     .card.open > ul {
         display: block;
     }
+    /* .card > p,
+.card > ul,
+.card .tags,
+.card .tags span {
+    color: #222;
+} */
 
     /* optional: smaller text inside the sections */
     .tags {
