@@ -8,7 +8,7 @@ body {
     color: #FFFFFF;
     /*trying out background gradient*/
     /*background: rgb(63,94,251);*/
-    background: linear-gradient(145deg, rgba(63,94,251,1) 0%, rgba(58,67,125,1) 0%, rgba(184,71,181,1) 100%);
+    background: linear-gradient(145deg, rgba(63,94,251,1) 0%, rgba(58,67,125,1) 0%, #b847b4 100%);
 	
 }
 

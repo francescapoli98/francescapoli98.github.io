@@ -14,7 +14,7 @@ html{
 } */
  /* BOTTONI CHE RIMANDANO A SEZIONI DELLO SCROLL ('my work' e 'contact me') */
  /* contenitore: i due bottoni centrati e con spazio tra loro */
-.tm-content .nav {
+.tm-content .nav, #socials, #pic, .ghrepo{
     justify-content: center;
     gap: 16px;
     font-family: 'Cutive Mono', monospace;
@@ -48,6 +48,19 @@ html{
     box-shadow: 0 8px 20px rgba(0,0,0,.25);
 }
 
+/* Bottoni per visualizzare cv ed europass, cambio colori ma stesso stile */
+#cvbuttons .nav-link{
+    border: 1.5px solid rgba(184, 71, 181, 1);
+    color: rgba(184, 71, 181, 1);    
+}
+#cvbuttons .nav-link:hover,
+#cvbuttons .nav-link:focus {
+    background: rgba(184, 71, 181, 1);
+    border-color: #fff;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
 /* "my work" = azione principale: pieno, con gradiente magenta-viola */
 /* .tm-content .nav-item:first-child .nav-link {
     border-color: transparent;
