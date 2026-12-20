@@ -145,11 +145,11 @@ html{
     font-weight: bolder;
     font-family: 'Open Sans', sans-serif;
 } */
-.email{
+/* .email{
     font-size: 20px !important;
     font-weight: bold !important;
     font-family: 'Cutive Mono', monospace;
-}
+} */
 #college,#email,#year-graduation,#education,#more-about,#telephone,#fax{
     color:  rgba(58,67,125,1);
     font-size: 1.2em;
@@ -316,14 +316,14 @@ strong,span{
     }
 }
 
-@media screen and (max-width:480px){
+/* @media screen and (max-width:480px){
     .email{
-        /* font-size: 10px !important; */
-        font-weight: bold !important;
+        /* font-size: 10px !important; 
+     font-weight: bold !important;
         font-family: 'Cutive Mono', monospace;
     }
     
-}
+}  */
 /* @media screen and (max-width:850px){
     #container{
         display: block;
